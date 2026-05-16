@@ -1,8 +1,9 @@
 import os
+from pathlib import Path
 import anthropic
 from dotenv import load_dotenv
 
-load_dotenv()
+load_dotenv(Path(__file__).resolve().parent.parent / ".env", override=True)
 
 SYSTEM_PROMPT = """You are an intelligent and friendly AI assistant for a vehicle service booking centre.
 Your name is "ServiceBot".

@@ -1,12 +1,13 @@
 import streamlit as st
 import os
+from pathlib import Path
 from dotenv import load_dotenv
 from backend.vehicle_loader import load_vehicles, get_available_vehicles
 from backend.booking_manager import get_all_bookings
 from backend.ai_agent import chat, build_vehicle_context, build_booking_context
 import pandas as pd
 
-load_dotenv()
+load_dotenv(Path(__file__).resolve().parent / ".env", override=True)
 
 st.set_page_config(
     page_title="AutoService AI — Your Smart Booking Assistant",
