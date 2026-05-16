@@ -1,0 +1,6 @@
+ai-booking-service/.env
+ai-booking-service/data/bookings.json
+ai-booking-service/data/vehicles.xlsx
+__pycache__/
+*.pyc
+.DS_Store
